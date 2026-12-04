@@ -2,7 +2,7 @@
 
 ชื่อ-สกุล: Nontaphat Petgorn  
 รหัสนักศึกษา: 67115253  
-ลิงก์ repo: [เพิ่มลิงก์ GitHub หลังจาก Push]
+ลิงก์ repo: https://github.com/peet480312/lab03_register
 
 ## Q1 · Requirement → โค้ด
 
